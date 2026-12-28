@@ -1,0 +1,72 @@
+[
+  {
+    "objectID": "pricing.html",
+    "href": "pricing.html",
+    "title": "Pricing",
+    "section": "",
+    "text": "Every plan includes the full product. Plans differ only in the support and services you get, never in the number of users, workstations or servers your customers run."
+  },
+  {
+    "objectID": "pricing.html#every-plan-includes",
+    "href": "pricing.html#every-plan-includes",
+    "title": "Pricing",
+    "section": "Every plan includes",
+    "text": "Every plan includes\n\n\nLicense server for Linux and Windows\nC and Python client libraries\nLive usage dashboard and usage history\nLicense generation tooling\nUnlimited modules and license counts\nLicenses bound to the customer’s machine\nLicense to redistribute with your product"
+  },
+  {
+    "objectID": "pricing.html#choose-your-support",
+    "href": "pricing.html#choose-your-support",
+    "title": "Pricing",
+    "section": "Choose your support",
+    "text": "Choose your support\n\n\n\n\n\nStandard\nProfessional\nEnterprise\n\n\n\n\nEmail response\n5 business days\n2 business days\n4 hours\n\n\nPriority bug fixes\n–\nYes\nYes\n\n\nIntegration help\n–\nYes\nDedicated\n\n\nCustom module naming and branding\n–\nYes\nYes\n\n\nCustom builds and deployment consultation\n–\n–\nYes\n\n\n\n\nTell us which level suits you and we will send a quote.\nGet a quote"
+  },
+  {
+    "objectID": "pricing.html#frequently-asked-questions",
+    "href": "pricing.html#frequently-asked-questions",
+    "title": "Pricing",
+    "section": "Frequently asked questions",
+    "text": "Frequently asked questions\n\nIs Chitragupta open source?\nNo. Chitragupta is proprietary commercial software. The server binaries, client libraries, and license generation tooling are provided to licensed vendors. Source code is not distributed.\n\n\nIs there a per-user or per-server fee?\nNo. Pricing is based on the support tier, not the number of end users, workstations, or server instances your customers run.\n\n\nWhat do my customers receive?\nYour customers receive the Chitragupta server with its administration tools, the usage dashboard, a setup guide, and a license file you generate for them. The license file is bound to their specific machine’s hardware ID and controls which modules are licensed and for how long.\n\n\nWhich platforms are supported?\nThe server and the client libraries run on 64-bit Linux and on 64-bit Windows 10, Windows Server 2016, or later. They can be mixed: an application on Windows can use a server on Linux, and the other way round. On Windows, the C client library is built for MinGW-w64 GCC and cannot be linked with Visual Studio (MSVC).\n\n\nIs the traffic encrypted?\nYes, TLS is on by default. A server can also be started in plain text mode for applications built before TLS was added. Each server uses one mode for all of its clients.\n\n\nCan a customer move their license to another machine?\nYes. They uninstall on the old machine and send you the encrypted record it produces. You verify the record, then issue a license for the new machine.\n\n\nDo my customers need internet access?\nNo. The license server runs entirely on your customer’s LAN. There are no cloud callbacks, no license activations against a remote server, and no internet requirement at runtime.\n\n\nCan one Chitragupta server manage licenses for multiple modules?\nYes. A single server supports multiple independently licensed modules, each with its own license count and expiry settings.\n\n\nWhat happens when a support contract expires?\nYour existing deployment keeps working — support contracts do not affect the server’s operation. You simply lose access to priority support and new releases until you renew."
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Get in touch",
+    "section": "",
+    "text": "For licensing, pricing and distribution packages, email us. We typically respond within one business day.\nEmail chitragoopta@gmail.com"
+  },
+  {
+    "objectID": "contact.html#what-to-include",
+    "href": "contact.html#what-to-include",
+    "title": "Get in touch",
+    "section": "What to include",
+    "text": "What to include\n\nWhat your product does, and the modules you want to license\nThe platforms you and your customers use: Linux, Windows or both\nRoughly how many customers you expect to deploy to\nThe support level you have in mind\nWhether you need help adding the client library or setting up license generation"
+  },
+  {
+    "objectID": "contact.html#technical-support",
+    "href": "contact.html#technical-support",
+    "title": "Get in touch",
+    "section": "Technical support",
+    "text": "Technical support\nIf you have a support contract, use your existing support channel. To set one up, email us at the address above."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "Chitragupta is a floating license manager built for software vendors who ship expensive, professional-grade tools. Its goal is to give your customers the flexibility of network licensing without requiring you to build and maintain the infrastructure yourself."
+  },
+  {
+    "objectID": "about.html#design-philosophy",
+    "href": "about.html#design-philosophy",
+    "title": "About",
+    "section": "Design philosophy",
+    "text": "Design philosophy\n\nA daemon, not a library\nChitragupta runs as a standalone server process, not as a library linked into your application. This means the license enforcement logic lives outside your codebase — it can be updated independently, and a single server deployment serves your entire product suite.\n\n\nTCP, not REST\nThe client/server protocol is a lightweight text-based protocol over TCP, secured with TLS by default. This keeps the client footprint minimal: a single C library with no dependencies beyond OpenSSL, or a Python client that uses only the standard library. There is no HTTP stack, no JSON parsing, and no web framework on either side.\n\n\nConnection-based with heartbeat recovery\nEach client connects to claim a session, then sends periodic heartbeats to prove it is still alive. If a client crashes or loses network access, the server automatically reclaims its licenses after the heartbeat timeout — no manual cleanup required.\n\n\nHardware-bound licenses\nLicense files are cryptographically signed and bound to the customer’s host ID and installation ID. A license file cannot be copied to a different machine. Expiry dates are enforced server-side.\n\n\nThe same on Linux and Windows\nThe server, its tools, and the client libraries are available for both platforms, with the same options, client API, and license format. Applications on one can use a server on the other.\n\n\nUsage you can see\nThe server records every checkout and checkin. The bundled usagetop dashboard shows who holds a license now and how use has changed over days and months, so decisions about license counts rest on data.\n\n\nSelf-hosted by default\nThe server runs entirely within the customer’s network. There are no cloud callbacks, no activation servers, and no dependency on external infrastructure. Air-gapped environments work without modification."
+  },
+  {
+    "objectID": "about.html#proprietary-software",
+    "href": "about.html#proprietary-software",
+    "title": "About",
+    "section": "Proprietary software",
+    "text": "Proprietary software\nChitragupta is commercial, proprietary software. It is distributed to software vendors under a commercial license. Source code is not publicly available. Contact us for licensing and distribution terms.\nContact us"
+  }
+]
