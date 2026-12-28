@@ -6,6 +6,7 @@ project:
 
 website:
   title: "Chitragupta"
+  site-url: https://chitragupta.in
   description: "Floating license management for software vendors"
   favicon: assets/favicon.ico
 
