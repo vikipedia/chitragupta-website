@@ -1,0 +1,45 @@
+---
+title: "About"
+description: "How Chitragupta is designed: a standalone, self-hosted license server with a small client library and hardware-bound licenses."
+anchor-sections: false
+toc: false
+sidebar: false
+---
+
+Chitragupta is a floating license manager built for software vendors who ship expensive, professional-grade tools. Its goal is to give your customers the flexibility of network licensing without requiring you to build and maintain the infrastructure yourself.
+
+## Design philosophy
+
+### A daemon, not a library
+
+Chitragupta runs as a standalone server process, not as a library linked into your application. This means the license enforcement logic lives outside your codebase — it can be updated independently, and a single server deployment serves your entire product suite.
+
+### TCP, not REST
+
+The client/server protocol is a lightweight text-based protocol over TCP, secured with TLS by default. This keeps the client footprint minimal: a single C library with no dependencies beyond OpenSSL, or a Python client that uses only the standard library. There is no HTTP stack, no JSON parsing, and no web framework on either side.
+
+### Connection-based with heartbeat recovery
+
+Each client connects to claim a session, then sends periodic heartbeats to prove it is still alive. If a client crashes or loses network access, the server automatically reclaims its licenses after the heartbeat timeout — no manual cleanup required.
+
+### Hardware-bound licenses
+
+License files are cryptographically signed and bound to the customer's host ID and installation ID. A license file cannot be copied to a different machine. Expiry dates are enforced server-side.
+
+### The same on Linux and Windows
+
+The server, its tools, and the client libraries are available for both platforms, with the same options, client API, and license format. Applications on one can use a server on the other.
+
+### Usage you can see
+
+The server records every checkout and checkin. The bundled `usagetop` dashboard shows who holds a license now and how use has changed over days and months, so decisions about license counts rest on data.
+
+### Self-hosted by default
+
+The server runs entirely within the customer's network. There are no cloud callbacks, no activation servers, and no dependency on external infrastructure. Air-gapped environments work without modification.
+
+## Proprietary software
+
+Chitragupta is commercial, proprietary software. It is distributed to software vendors under a commercial license. Source code is not publicly available. Contact us for licensing and distribution terms.
+
+[Contact us](contact.qmd){.btn-solid}

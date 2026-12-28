@@ -1,0 +1,78 @@
+---
+title: "Pricing"
+description: "Every Chitragupta plan includes the full product. Plans differ in support, not in users, servers or features."
+page-layout: article
+toc: false
+sidebar: false
+anchor-sections: false
+---
+
+Every plan includes the full product. Plans differ only in the support and services you get, never in the number of users, workstations or servers your customers run.
+
+## Every plan includes
+
+::: {.included-list}
+- License server for Linux and Windows
+- C and Python client libraries
+- Live usage dashboard and usage history
+- License generation tooling
+- Unlimited modules and license counts
+- Licenses bound to the customer's machine
+- License to redistribute with your product
+:::
+
+## Choose your support
+
+::: {.plan-table}
+
+|  | Standard | Professional | Enterprise |
+|--------|-----|-----|-----|
+| **Email response** | 5 business days | 2 business days | 4 hours |
+| **Priority bug fixes** | – | Yes | Yes |
+| **Integration help** | – | Yes | Dedicated |
+| **Custom module naming and branding** | – | Yes | Yes |
+| **Custom builds and deployment consultation** | – | – | Yes |
+
+:::
+
+Tell us which level suits you and we will send a quote.
+
+[Get a quote](contact.qmd){.btn-solid}
+
+## Frequently asked questions
+
+### Is Chitragupta open source?
+
+No. Chitragupta is proprietary commercial software. The server binaries, client libraries, and license generation tooling are provided to licensed vendors. Source code is not distributed.
+
+### Is there a per-user or per-server fee?
+
+No. Pricing is based on the support tier, not the number of end users, workstations, or server instances your customers run.
+
+### What do my customers receive?
+
+Your customers receive the Chitragupta server with its administration tools, the usage dashboard, a setup guide, and a license file you generate for them. The license file is bound to their specific machine's hardware ID and controls which modules are licensed and for how long.
+
+### Which platforms are supported?
+
+The server and the client libraries run on 64-bit Linux and on 64-bit Windows 10, Windows Server 2016, or later. They can be mixed: an application on Windows can use a server on Linux, and the other way round. On Windows, the C client library is built for MinGW-w64 GCC and cannot be linked with Visual Studio (MSVC).
+
+### Is the traffic encrypted?
+
+Yes, TLS is on by default. A server can also be started in plain text mode for applications built before TLS was added. Each server uses one mode for all of its clients.
+
+### Can a customer move their license to another machine?
+
+Yes. They uninstall on the old machine and send you the encrypted record it produces. You verify the record, then issue a license for the new machine.
+
+### Do my customers need internet access?
+
+No. The license server runs entirely on your customer's LAN. There are no cloud callbacks, no license activations against a remote server, and no internet requirement at runtime.
+
+### Can one Chitragupta server manage licenses for multiple modules?
+
+Yes. A single server supports multiple independently licensed modules, each with its own license count and expiry settings.
+
+### What happens when a support contract expires?
+
+Your existing deployment keeps working — support contracts do not affect the server's operation. You simply lose access to priority support and new releases until you renew.

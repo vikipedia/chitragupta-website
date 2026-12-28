@@ -1,0 +1,462 @@
+/*-- scss:defaults --*/
+$brand-blue: #2471a3;       /* buttons and icons: 5.3:1 on white */
+$brand-blue-dark: #21618c;  /* links and hover: 6.7:1 on white */
+$link-color: $brand-blue-dark;
+
+/*-- scss:rules --*/
+
+.icon {
+  display: block;
+  width: 2rem;
+  height: 2rem;
+  fill: none;
+  stroke: $brand-blue;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ── Hero band ──────────────────────────────────────────────────────── */
+.hero-band {
+  background: linear-gradient(135deg, #1a252f 0%, $brand-blue 100%);
+  color: #fff;
+  padding: 5rem 2rem !important;
+  text-align: center;
+}
+
+.hero-band h1 {
+  font-size: 2.6rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 1.25rem;
+  color: #fff;
+}
+
+.hero-band p.lead {
+  font-size: 1.2rem;
+  color: rgba(255,255,255,0.95);
+  max-width: 640px;
+  margin: 0 auto 2rem;
+  text-wrap: balance;
+}
+
+.hero-actions p {
+  margin: 0;
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* ── CTA buttons ────────────────────────────────────────────────────── */
+.btn-cta-primary {
+  display: inline-block;
+  background: #fff;
+  color: $brand-blue !important;
+  padding: .75rem 2rem;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 1rem;
+  text-decoration: none !important;
+}
+
+.btn-cta-primary:hover {
+  background: #ecf0f1;
+}
+
+.btn-cta-secondary {
+  display: inline-block;
+  background: transparent;
+  color: #fff !important;
+  padding: .75rem 2rem;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 1rem;
+  border: 2px solid rgba(255,255,255,0.6);
+  text-decoration: none !important;
+}
+
+.btn-cta-secondary:hover {
+  border-color: #fff;
+  background: rgba(255,255,255,0.1);
+}
+
+/* ── Section titles ─────────────────────────────────────────────────── */
+.section-title {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin: 0 0 .5rem;
+  padding: 0;
+  border: 0;
+  color: #2c3e50;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 2.5rem;
+  max-width: 560px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ── Problem/solution strip ─────────────────────────────────────────── */
+.value-strip {
+  background: #f8f9fa;
+  padding: 3.5rem 2rem !important;
+}
+
+.value-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.value-card {
+  text-align: center;
+  padding: 0 .5rem;
+}
+
+.value-card .icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  margin: 0 auto .75rem;
+}
+
+.value-card h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin: 0 0 .4rem;
+}
+
+.value-card p {
+  font-size: .95rem;
+  color: #666;
+  margin: 0;
+}
+
+/* ── How it works ───────────────────────────────────────────────────── */
+.how-it-works {
+  padding: 4rem 2rem !important;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.step {
+  text-align: center;
+  padding: 0 .5rem;
+}
+
+.step-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem;
+  height: 3rem;
+  background: $brand-blue;
+  color: #fff;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.step h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin: 0 0 .4rem;
+}
+
+.step p {
+  font-size: .9rem;
+  color: #666;
+  margin: 0;
+}
+
+/* ── Feature grid ───────────────────────────────────────────────────── */
+.features-section {
+  padding: 4rem 2rem !important;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.feature-card {
+  background: #fff;
+  border: 1px solid #e9ecef;
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.feature-card .icon {
+  margin-bottom: .75rem;
+}
+
+.feature-card h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin: 0 0 .4rem;
+}
+
+.feature-card p {
+  font-size: .9rem;
+  color: #666;
+  margin: 0;
+}
+
+/* ── Usage dashboard section ────────────────────────────────────────── */
+.usage-section {
+  background: #f8f9fa;
+  padding: 4rem 2rem !important;
+}
+
+.usage-inner,
+.platform-inner {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.terminal {
+  background: #1a252f;
+  color: #ecf0f1;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin: 0;
+  font-size: .9rem;
+  line-height: 1.6;
+  overflow-x: auto;
+  white-space: pre;
+
+  .t-dim { color: #95a5a6; }
+  .t-green { color: #2ecc71; }
+  .t-yellow { color: #f1c40f; }
+  .t-red { color: #ff6b5b; }
+}
+
+.terminal-caption {
+  text-align: center;
+  font-size: .85rem;
+  color: #666;
+  margin: .75rem 0 2rem;
+}
+
+.usage-points {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin: 0 0 .4rem;
+  }
+
+  p {
+    font-size: .9rem;
+    color: #666;
+    margin: 0;
+  }
+}
+
+/* ── Platform table ─────────────────────────────────────────────────── */
+.platform-section {
+  background: #f8f9fa;
+  padding: 4rem 2rem !important;
+}
+
+.platform-inner {
+  overflow-x: auto;
+}
+
+/* ── Code snippet section ───────────────────────────────────────────── */
+.code-section {
+  padding: 4rem 2rem !important;
+}
+
+.code-section .inner {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* ── CTA footer band ────────────────────────────────────────────────── */
+.cta-band {
+  background: linear-gradient(135deg, #1a252f 0%, $brand-blue 100%);
+  color: #fff;
+  padding: 4rem 2rem !important;
+  text-align: center;
+}
+
+.cta-band h2 {
+  border: 0;
+  padding: 0;
+  margin-top: 0;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 1rem;
+}
+
+.cta-band p {
+  color: rgba(255,255,255,0.95);
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+/* ── Pricing and shared buttons ─────────────────────────────────────── */
+.btn-solid {
+  display: inline-block;
+  background: $brand-blue;
+  color: #fff !important;
+  padding: .7rem 1.75rem;
+  border-radius: 4px;
+  font-weight: 700;
+  text-decoration: none !important;
+
+  &:hover { background: $brand-blue-dark; }
+}
+
+.included-list ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: .5rem 2rem;
+
+  li {
+    position: relative;
+    padding-left: 1.6rem;
+  }
+
+  li::before {
+    content: "";
+    position: absolute;
+    left: .25rem;
+    top: .3em;
+    width: .4rem;
+    height: .75rem;
+    border: solid #1e8449;
+    border-width: 0 2.5px 2.5px 0;
+    transform: rotate(45deg);
+  }
+}
+
+.plan-table { margin-bottom: 1.5rem; }
+
+/* page descriptions are for search engines and link previews only */
+#title-block-header .description { display: none; }
+
+main h3 { font-size: 1.2rem; }
+
+/* ── Keyboard focus ─────────────────────────────────────────────────── */
+a:focus-visible,
+.nav-tabs .nav-link:focus-visible {
+  outline: 3px solid $brand-blue;
+  outline-offset: 3px;
+}
+
+.navbar a:focus-visible,
+.hero-band a:focus-visible,
+.cta-band a:focus-visible {
+  outline-color: #fff;
+}
+
+/* ── Phones ─────────────────────────────────────────────────────────── */
+@media (max-width: 991px) {
+  .hero-band h1 {
+    text-wrap: balance;
+    br { display: none; }
+  }
+}
+
+@media (max-width: 700px) {
+  .value-grid,
+  .steps-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 600px) {
+  .code-section pre.sourceCode {
+    overflow-x: auto;
+    font-size: .8rem;
+
+    > code.sourceCode,
+    > code.sourceCode > span { white-space: pre; }
+  }
+
+  .hero-band { padding: 3.5rem 1.25rem !important; }
+  .hero-band h1 {
+    font-size: 1.9rem;
+  }
+
+  .value-strip,
+  .how-it-works,
+  .usage-section,
+  .features-section,
+  .platform-section,
+  .code-section,
+  .cta-band { padding: 2.5rem 1.25rem !important; }
+
+  .terminal {
+    padding: 1rem;
+    font-size: .62rem;
+    .t-extra { display: none; }
+  }
+
+  .platform-inner table,
+  .plan-table table {
+    font-size: .82rem;
+    td, th { padding: .5rem .35rem; }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  * { transition: none !important; }
+}
+
+/* ── Navbar logo ────────────────────────────────────────────────────── */
+.navbar .navbar-logo {
+  max-height: 34px;
+}
+
+/* ── Navbar CTA button ──────────────────────────────────────────────── */
+.navbar .navbar-nav.ms-auto .nav-link {
+  display: inline-block;
+  background: $brand-blue;
+  color: #fff !important;
+  padding: .3rem 1rem;
+  border-radius: 4px;
+
+  &:hover { background: $brand-blue-dark; }
+}
+
+/* ── Suppress Quarto title on full-layout pages ─────────────────────── */
+.page-layout-full .quarto-title-meta,
+.page-layout-full #title-block-header {
+  display: none;
+}
+
+/* ── Misc ───────────────────────────────────────────────────────────── */
+.content-section {
+  padding: 4rem 2rem !important;
+  max-width: 1000px;
+  margin: 0 auto;
+}

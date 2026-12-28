@@ -1,0 +1,23 @@
+---
+title: "Get in touch"
+description: "Contact Chitragupta for vendor licensing, pricing, distribution packages and integration help."
+toc: false
+sidebar: false
+anchor-sections: false
+---
+
+For licensing, pricing and distribution packages, email us. We typically respond within one business day.
+
+[Email chitragoopta@gmail.com](mailto:chitragoopta@gmail.com?subject=Chitragupta%20licensing%20inquiry){.btn-solid}
+
+## What to include
+
+- What your product does, and the modules you want to license
+- The platforms you and your customers use: Linux, Windows or both
+- Roughly how many customers you expect to deploy to
+- The [support level](pricing.qmd) you have in mind
+- Whether you need help adding the client library or setting up license generation
+
+## Technical support
+
+If you have a support contract, use your existing support channel. To set one up, email us at the address above.

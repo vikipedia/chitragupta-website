@@ -1,0 +1,253 @@
+---
+pagetitle: "Self-hosted floating license server"
+description: "Self-hosted floating license server for software vendors. C and Python clients, Linux and Windows, no internet required."
+page-layout: custom
+toc: false
+sidebar: false
+anchor-sections: false
+---
+
+::: {.hero-band}
+# Give your customers floating licenses, <br>not per-seat headaches.
+
+<p class="lead">Chitragupta is a self-hosted license server you ship with your software. Add the C or Python client once, and your customers share licenses across their network.</p>
+
+<div class="hero-actions">
+[Contact sales](contact.qmd){.btn-cta-primary}
+[View plans](pricing.qmd){.btn-cta-secondary}
+</div>
+:::
+
+::: {.value-strip}
+<h2 class="visually-hidden">Why floating licenses</h2>
+<div class="value-grid">
+<div class="value-card">
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.5c2.1.8 3.5 2.8 3.5 5.5"/></svg>
+<h3>Per-seat pricing costs you deals</h3>
+<p>A team of 50 may never have more than 10 people using your software at once. Selling them 50 seats prices you out.</p>
+</div>
+<div class="value-card">
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 11a8 8 0 0 1 14-4.5L20 9M20 4v5h-5"/><path d="M20 13a8 8 0 0 1-14 4.5L4 15M4 20v-5h5"/></svg>
+<h3>Floating licenses fit real use</h3>
+<p>The same team shares 10 licenses. Up to 10 people work at once, and the next one gets a clear message until a license is free.</p>
+</div>
+<div class="value-card">
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="7" rx="1.5"/><rect x="3" y="13" width="18" height="7" rx="1.5"/><path d="M7 7.5h.01M7 16.5h.01M11 7.5h6M11 16.5h6"/></svg>
+<h3>Self-hosted, no cloud service</h3>
+<p>Your customer runs the server on their own network. It never needs the internet, and no data leaves the building.</p>
+</div>
+</div>
+:::
+
+::: {.how-it-works}
+<h2 class="section-title">How it works</h2>
+<p class="section-subtitle">Three steps from integration to your customer's first checkout.</p>
+
+<div class="steps-grid">
+<div class="step">
+<div class="step-number" aria-hidden="true">1</div>
+<h3>You add the client library</h3>
+<p>Link <code>libchitraguptaclient</code>, or import the Python client. Check a license out on startup and back in on exit. Heartbeats run in the background.</p>
+</div>
+<div class="step">
+<div class="step-number" aria-hidden="true">2</div>
+<h3>Your customer runs the server</h3>
+<p>One folder, plus a license file you sign for their machine. It runs on Linux or Windows, anywhere the workstations can reach.</p>
+</div>
+<div class="step">
+<div class="step-number" aria-hidden="true">3</div>
+<h3>Users launch, licenses flow</h3>
+<p>Each application takes a license on launch and returns it on exit. If all are in use, your application is told, so it can explain.</p>
+</div>
+</div>
+:::
+
+::: {.usage-section}
+<h2 class="section-title">See who is using what, live</h2>
+<p class="section-subtitle">The <code>usagetop</code> dashboard ships with the server and runs in any terminal. It only reads the database, so it is always safe to run.</p>
+
+<div class="usage-inner">
+<pre class="terminal" role="img" aria-label="Sample usagetop output. solver: 8 of 8 licenses in use. cad-tool: 6 of 10. mesh: 4 of 5. viewer: 3 of 25."><span class="t-dim">module    in use                           %<span class="t-extra">  peak 30d  expires</span></span>
+solver       8/8  <span class="t-red">████████████████████</span><span class="t-dim"></span>  100%<span class="t-extra">         8<span class="t-yellow">      61d</span></span>
+cad-tool    6/10  <span class="t-green">████████████</span><span class="t-dim">░░░░░░░░</span>   60%<span class="t-extra">         9     412d</span>
+mesh         4/5  <span class="t-yellow">████████████████</span><span class="t-dim">░░░░</span>   80%<span class="t-extra">         5     412d</span>
+viewer      3/25  <span class="t-green">██</span><span class="t-dim">░░░░░░░░░░░░░░░░░░</span>   12%<span class="t-extra">        11     412d</span></pre>
+<p class="terminal-caption">Licenses in use now, with sample data.</p>
+<div class="usage-points">
+<div>
+<h3>Who holds a license</h3>
+<p>User, machine, module, how long it has been held, and whether the client is still responding.</p>
+</div>
+<div>
+<h3>When you run out</h3>
+<p>Peak use per day, the days every license was taken, and the busiest hours.</p>
+</div>
+<div>
+<h3>How many you need</h3>
+<p>Monthly peaks and license-hours against the licensed count, for renewals based on real use.</p>
+</div>
+</div>
+</div>
+:::
+
+::: {.features-section}
+<h2 class="section-title">Built for production use</h2>
+<p class="section-subtitle">What keeps license counts right when machines and networks misbehave.</p>
+
+<div class="feature-grid">
+<div class="feature-card">
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.8 2.8L16.2 9.5"/></svg>
+<h3>Counts that hold</h3>
+<p>Checkouts are atomic, so the limit is never exceeded, even when dozens of workstations ask at the same moment.</p>
+</div>
+<div class="feature-card">
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 12H7l2.5-6.5 5 13L17 12h4.5"/></svg>
+<h3>Recovery after a crash</h3>
+<p>Clients send heartbeats. If one crashes or drops off the network, its licenses return to the pool without manual cleanup.</p>
+</div>
+<div class="feature-card">
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="7" height="7" rx="1"/><rect x="13.5" y="3.5" width="7" height="7" rx="1"/><rect x="3.5" y="13.5" width="7" height="7" rx="1"/><rect x="13.5" y="13.5" width="7" height="7" rx="1"/></svg>
+<h3>Many modules, one server</h3>
+<p>Give each module its own count and expiry date, and run a whole product suite from a single deployment.</p>
+</div>
+<div class="feature-card">
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 4v16h16"/><path d="M8.5 16v-4M12.5 16V8M16.5 16v-6"/></svg>
+<h3>Usage history</h3>
+<p>Every checkout and checkin is recorded in SQLite. Older detail is archived automatically and kept as daily summaries.</p>
+</div>
+<div class="feature-card">
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4.5" y="10.5" width="15" height="10" rx="1.5"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></svg>
+<h3>TLS by default</h3>
+<p>Traffic between applications and server is encrypted. A plain text mode supports clients built before TLS.</p>
+</div>
+<div class="feature-card">
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8.5 20h7M12 16v4M9 10l2 2 4-4"/></svg>
+<h3>Bound to one machine</h3>
+<p>License files are signed for one server. To move, the customer uninstalls and sends you a record you can verify.</p>
+</div>
+</div>
+:::
+
+::: {.platform-section}
+<h2 class="section-title">Linux and Windows</h2>
+<p class="section-subtitle">Server and clients run on either, in any combination. License files are the same on both.</p>
+
+<div class="platform-inner">
+
+|  | Linux | Windows |
+|----|--------|--------|
+| **Requires** | x86-64; builds available for glibc 2.17 (CentOS 7 / RHEL 7) | 64-bit Windows 10, Windows Server 2016, or later |
+| **Server** | Standalone executable; run it from systemd or your init system | Standalone executable, with a Windows service that starts at boot |
+| **C client** | Static library for GCC | Static library for MinGW-w64 GCC (not Visual Studio) |
+| **Python client** | Included | Included |
+
+</div>
+:::
+
+::: {.code-section}
+<div class="inner">
+<h2 class="section-title">Integration in minutes</h2>
+<p class="section-subtitle">Add the client library and three calls: connect, checkout, checkin.</p>
+
+::: {.panel-tabset}
+
+## C
+
+```c
+#include <stdio.h>
+#include <stdlib.h>
+#include "client.h"
+
+#define HOST "192.168.1.10"
+#define PORT 27100
+
+/* You decide how often to send heartbeats and what happens when they fail */
+unsigned int heartbeat_interval(void)         { return 10; }  /* seconds */
+unsigned int allowed_heartbeat_failures(void) { return 10; }
+void heartbeat_callback_function(void) {
+    fprintf(stderr, "Lost the license server\n");
+    exit(1);
+}
+
+int main(void) {
+    ssl_init();
+
+    /* Connect to the license server and start the heartbeat thread */
+    int clientid = connection(HOST, PORT);
+    if (clientid < 0) {
+        fprintf(stderr, "Could not reach license server\n");
+        return 1;
+    }
+
+    /* Check out one license for the "cad-tool" module */
+    if (checkout("cad-tool", 1, HOST, PORT, clientid) == 0) {
+        fprintf(stderr, "No licenses available\n");
+        disconnect(HOST, PORT, clientid);
+        ssl_cleanup();
+        return 1;
+    }
+
+    run_application();
+
+    /* Return the license when done */
+    checkin("cad-tool", 1, HOST, PORT, clientid);
+    disconnect(HOST, PORT, clientid);
+    ssl_cleanup();
+    return 0;
+}
+```
+
+## Python
+
+```python
+import os
+import sys
+import client
+
+HOST, PORT = "192.168.1.10", 27100
+
+def lost_server():
+    print("Lost the license server", file=sys.stderr)
+    os._exit(1)      # called on the heartbeat thread
+
+# You decide how often to send heartbeats and what happens when they fail
+client.heartbeat_interval = lambda: 10          # seconds
+client.allowed_heartbeat_failures = lambda: 10
+client.heartbeat_callback_function = lost_server
+
+client.ssl_init()
+
+# Connect to the license server and start the heartbeat thread
+clientid = client.connection(HOST, PORT)
+if clientid < 0:
+    sys.exit("Could not reach license server")
+
+try:
+    # Check out one license for the "cad-tool" module
+    if client.checkout("cad-tool", 1, HOST, PORT, clientid) == 0:
+        sys.exit("No licenses available")
+
+    run_application()
+
+    # Return the license when done
+    client.checkin("cad-tool", 1, HOST, PORT, clientid)
+finally:
+    client.disconnect(HOST, PORT, clientid)
+    client.ssl_cleanup()
+```
+
+:::
+
+</div>
+:::
+
+::: {.cta-band}
+<h2>Ready to offer floating licenses?</h2>
+
+<p>Tell us about your product, and we will send a distribution package and pricing.</p>
+
+<div class="hero-actions">
+[Contact sales](contact.qmd){.btn-cta-primary}
+[View plans](pricing.qmd){.btn-cta-secondary}
+</div>
+:::
