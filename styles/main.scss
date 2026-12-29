@@ -437,6 +437,19 @@ a:focus-visible,
   max-height: 34px;
 }
 
+/* Quarto reserves 115px beside the logo for tools we don't use, which
+   cropped the name on narrow phones. Reserve only the menu button. */
+@media (max-width: 991px) {
+  .navbar .navbar-brand-container { max-width: calc(100% - 64px); }
+
+  /* If space is still short, scale the logo down instead of cropping it */
+  .navbar .navbar-logo {
+    min-width: 0;
+    max-width: 100%;
+    object-fit: contain;
+  }
+}
+
 /* ── Navbar CTA button ──────────────────────────────────────────────── */
 .navbar .navbar-nav.ms-auto .nav-link {
   display: inline-block;
